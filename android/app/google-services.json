@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "480172290874",
+    "project_id": "wired-sign-473105-c4",
+    "storage_bucket": "wired-sign-473105-c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480172290874:android:e2042824fa9013dbde1603",
+        "android_client_info": {
+          "package_name": "com.a1gohms.a1agency"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs4PFewGBS-KG8vkEmNv5iQB1xjxVGWLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480172290874:android:5c3efbdede96f4cede1603",
+        "android_client_info": {
+          "package_name": "com.a1gohms.a1delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs4PFewGBS-KG8vkEmNv5iQB1xjxVGWLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480172290874:android:b7a04a731e077d9bde1603",
+        "android_client_info": {
+          "package_name": "com.a1gohms.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs4PFewGBS-KG8vkEmNv5iQB1xjxVGWLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
